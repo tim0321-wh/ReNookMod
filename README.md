@@ -1,2 +1,2 @@
 # ReNookMod
-Вторая жизнь для старого Nook Simple Touch
+Вторая жизнь для старого e-ink ридера B&N Nook Simple Touch
